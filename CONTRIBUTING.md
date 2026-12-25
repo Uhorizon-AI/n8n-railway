@@ -13,7 +13,7 @@
 - `Dockerfile`: imagen oficial y configuración del contenedor.
 - `README.md`: versión desplegable e instrucciones de Railway.
 - `AGENTS.md`: versión actual, compatibilidad e historial de actualizaciones.
-- `railway.toml`: configuración de Railway; modificarla solo cuando el cambio de versión lo exija.
+- Ajustes de Railway (panel del servicio, no hay archivo): Dockerfile, comprobación de salud `/` (300 s) y arranque `n8n start`.
 
 No modificar `.solar/`, credenciales, variables de Railway ni workflows durante una actualización de versión.
 

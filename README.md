@@ -26,7 +26,7 @@ N8N_ENCRYPTION_KEY=<your-static-encryption-key>
 > 🔐 `N8N_ENCRYPTION_KEY` is required if you want to migrate credentials between instances.
 
 > ✅ This configuration has been validated as functional on Railway with the official `n8n` image.  
-> The `healthcheckPath` in `railway.toml` was re-enabled with the path `/`, as it was successfully validated in production without causing startup errors.  
+> The Railway service settings (dashboard) hold the Dockerfile builder, the health check (`/`, 300 s) and the start command (`n8n start`). There is no config file in this repository.  
 
 > ℹ️ Replace `<your-domain>` with your Railway domain.
 
